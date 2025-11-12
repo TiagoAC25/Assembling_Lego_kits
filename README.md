@@ -62,12 +62,4 @@ The notebook displays multiple visual outputs for analysis and debugging:
 - **NumPy**
 - **Matplotlib**
 
-.
-├── data/
-│   ├── Calibration/        # Chessboard images for camera calibration
-│   ├── LEGO/               # Test images containing LEGO kits
-│   └── background.jpg      # Background reference image (no bricks)
-├── Assignemnt_1_Assembling_Lego_kits.ipynb   # Main Google Colab notebook
-├── calibration.py          # Camera calibration functions
-├── segmentation.py         # Color and white brick detection logic
-└── README.md               # Project documentation (this file)
+
